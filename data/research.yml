@@ -185,7 +185,9 @@
   authors: Blazar, D., Anthenelli, M., Gao, W., Goings, R., & Gershenson, S.
   year: 2026
   journal: Educational Evaluation and Policy Analysis
-  online: true
+  volume: '48'
+  issue: '3'
+  pages: 1206–1235
   link: https://doi.org/10.3102/01623737251412443
   open_access: true
   related:
@@ -206,7 +208,9 @@
   authors: Lagos, F., & Blazar, D.
   year: 2026
   journal: Educational Researcher
-  online: true
+  volume: '55'
+  issue: '7'
+  pages: 442–452
   link: https://doi.org/10.3102/0013189X261434481
   free_label: Author manuscript, earlier version
   manuscript: files/papers/Lagos-Blazar_2026_Professional-Staff-Diversity_ER_Earlier-Version.pdf

@@ -22,7 +22,7 @@ Output goes to `_site/`.
 
 ## Checklist to finish this site
 
-1. **Photo** — `files/headshot.jpg` was pulled from the UMD faculty directory (260×260, so on the small side). Swap in a better/current one if David has one.
+1. ~~**Photo**~~ — done 2026-12-01: `files/headshot.jpg` is now David's professional headshot (800×800 crop).
 2. **Bio voice** — the "About" paragraph on `index.qmd` is written in third person from public bio text. Rewrite it in David's own voice/framing.
 3. **CV** — `files/David-Blazar-CV.pdf` is David's October 2026 CV (the Word source is kept outside this public repo).
 4. **Publications** — `research.qmd`'s journal article list and "In Progress" section reflect the July 2025 CV plus three papers confirmed published since (Disparate Pathways; Localized Teacher Recruitment/Grow-Your-Own; Professional Staff Diversity — all 2026). Re-check the "In Progress" list periodically, since those are the ones most likely to have moved to publication.

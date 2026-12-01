@@ -65,7 +65,7 @@ Three pages, driven by two data files. To add or change a paper or media item, e
 
 ## To-do
 - [x] **Custom domain** `davidblazar.com` (GoDaddy), live 2026-11-12. DNS: four A records for `@` → 185.199.108.153, .109.153, .110.153, .111.153 and `www` CNAME → `david-blazar-website.github.io`; Enforce HTTPS on. Keep the TXT record `_github-pages-challenge-david-blazar-website`, and don't touch other GoDaddy records. No `CNAME` file is needed with Actions deploys.
-- [ ] Headshot: new 600×600 photo added 2026-11-12; David plans to replace it again soon.
+- [x] Headshot: replaced 2026-12-01 with David's professional photo (green background, 800×800 crop of `_0Z82514-Edit.jpg`).
 - Social links confirmed 2026-11-12 (Scholar user W73YpjsAAAAJ, LinkedIn david-blazar-69958ba). No ORCID.
 - Key-finding visuals: all 34 papers have a tailored card (chart, headline number, short list, or key idea). Paper PDFs are in David's local folder (Documents/Claude/Personal Website/Papers).
 - Free versions: eight accepted manuscripts are hosted in `files/papers/` (AJE 2017, EP 2017, ER 2015, ER 2020, EFP 2020, EEPA 2015, EER 2015, TCR 2020). IJEMST 2018, English Education 2011 and English Journal 2009 have no free version; David decided they show the journal link only (2026-11-12).

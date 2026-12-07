@@ -35,7 +35,6 @@
   date_label: August 2026
   link: https://thehill.com/opinion/congress-blog/economy-budget/6017347-childhood-investment-gap-analysis/
   image: images/media/hill-2026-budget-lines.svg
-  featured: true
   summary: A child’s well-being is shaped by education, health care, housing, nutrition and family resources together. Budgets should see it that way.
 - id: conversation-2026-black-teachers
   type: opinion
@@ -45,7 +44,6 @@
   date_label: June 2026
   link: https://theconversation.com/black-teachers-improve-outcomes-for-all-students-but-the-profession-remains-largely-white-281716
   image: images/media/conversation-2026-black-teachers.svg
-  featured: true
   summary: Decades of recruitment efforts have barely changed the teaching workforce. Closing the gap will take targeted, long-term investment.
 - id: brookings-2025-evaluations
   type: opinion
@@ -164,6 +162,16 @@
   date_label: May 2023
   link: https://www.youtube.com/watch?v=NebpmXN9rnU
   image: images/media/edtalks-2023-black-teachers.svg
+- id: edweek-2026-coaching-falls-short
+  type: news
+  title: Yet another study finds that teacher coaching often falls short. Here’s why
+  outlet: Education Week
+  date: 2026-12-04
+  date_label: December 2026
+  link: https://www.edweek.org/leadership/yet-another-study-finds-that-teacher-coaching-often-falls-short-heres-why/2026/12
+  image: images/media/edweek-2026-coaching-falls-short.svg
+  featured: true
+  summary: Education Week on a federal study of teacher-leader programs that did not raise achievement or retention; David says coaching by expert teachers could still help, if it is work they want to do.
 - id: baltsun-2026-vacancies
   type: news
   title: Maryland cuts teacher vacancies, but $60,000 salary floor brings new pressure

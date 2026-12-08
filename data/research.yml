@@ -11,6 +11,8 @@
 #   link:        journal version (DOI) for published papers; public version (e.g. EdWorkingPapers) for working papers
 #   open_access: true if the journal version is free to read (Creative Commons license)
 #   free_link, free_label: free version posted elsewhere, and where (rule b in DECISIONS.md)
+#   earlier_title: title of the free version when it differs (an earlier version under another name);
+#                used only in the hidden structured data (scripts/make_schema.py)
 #   manuscript:  path to an accepted manuscript hosted in files/papers/ (rule c)
 #   related:     commentary, briefs or podcasts about this study: [{label, link}] (shown as "Related" links;
 #                the same pieces are listed on the Media page)
@@ -341,6 +343,7 @@
   link: https://doi.org/10.3102/0013189X241261336
   free_link: https://edworkingpapers.com/ai21-501
   free_label: EdWorkingPapers, earlier version
+  earlier_title: 'Teachers of color, culturally responsive teaching, and student outcomes: Experimental evidence from the random assignment of teachers to classes'
   related:
   - label: 'Commentary: The Conversation'
     link: https://theconversation.com/black-teachers-improve-outcomes-for-all-students-but-the-profession-remains-largely-white-281716

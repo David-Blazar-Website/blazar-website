@@ -57,3 +57,8 @@ Standing decisions for davidblazar.com. Check this before changing the site, and
 - Monthly CV task (1st, 1:23 pm ET, runs on David's computer): adds new public working papers to the Word CV in his folder, moves newly published ones to Refereed Journal Articles, keeps a dated copy in `_previous versions/`, and asks David to export the PDF from Word; it then opens a pull request to replace `files/David-Blazar-CV.pdf` with his new PDF (2026-11-12). New public working papers now go on the site without waiting for the CV.
 
 - 2026-11-19: Links to briefs, papers, articles and other sites open in a new tab by default (David). Pages within the site open in the same tab.
+
+## Search visibility (2026-12-08)
+- davidblazar.com is verified in **Google Search Console** and **Bing Webmaster Tools** (David's dblazar@umd.edu login), with `sitemap.xml` submitted to both. Verification records live in GoDaddy DNS: a `google-site-verification` TXT record and a CNAME `f96d746e9e73c6e0fecb1fde00feda8c` → `verify.bing.com`. **Don't delete them.**
+- Goal (David): davidblazar.com should show up at least as prominently as his UMD profile, and the published *Educational Researcher* version of "Why Black teachers matter" should be favored over the earlier EdWorkingPaper (ai21-501, titled "Teachers of color, culturally responsive teaching, and student outcomes…").
+- **Structured data** (`scripts/make_schema.py`): the home page declares David as one Person whose other profiles are listed in `sameAs`; the Research page declares each published paper with its DOI as the main version. Free copies are marked `isBasedOn` (earlier version) or `workExample` (another copy of the same article). ORCID is left out, consistent with the no-ORCID decision.

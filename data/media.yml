@@ -164,6 +164,16 @@
   date_label: May 2023
   link: https://www.youtube.com/watch?v=NebpmXN9rnU
   image: images/media/edtalks-2023-black-teachers.svg
+- id: edweek-2026-teacher-leaders
+  type: news
+  title: Yet Another Study Finds That Teacher Coaching Often Falls Short. Here’s Why
+  outlet: Education Week
+  date: 2026-12-04
+  date_label: December 2026
+  link: https://www.edweek.org/leadership/yet-another-study-finds-that-teacher-coaching-often-falls-short-heres-why/2026/12
+  image: images/media/edweek-2026-teacher-leaders.svg
+  featured: true
+  summary: Education Week on a federal evaluation of teacher-leader coaching programs that found no gains; David notes coaching led by expert teachers can still benefit teachers and students.
 - id: baltsun-2026-vacancies
   type: news
   title: Maryland cuts teacher vacancies, but $60,000 salary floor brings new pressure

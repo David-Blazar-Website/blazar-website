@@ -6,6 +6,7 @@ Standing decisions for davidblazar.com. Check this before changing the site, and
 - **Live at https://davidblazar.com since 2026-11-12.** David approved launch that day. GoDaddy DNS points `@` (four A records, 185.199.108–111.153) and `www` (CNAME to `david-blazar-website.github.io`) to GitHub Pages; Enforce HTTPS is on. Edits now go straight to `main`, which publishes them.
 - Hosting: GitHub Pages, published by GitHub Actions on every push to `main`. Domain verified at the **organization** level (not personal), because the repo belongs to the `David-Blazar-Website` org.
 - Automated updates (scheduled tasks) only open pull requests for review. They never merge, and never touch DNS or Pages settings.
+- **Canonical addresses** (2026-12-10): every page names its preferred address (`canonical-url: true`), and the sitemap lists the homepage as `https://davidblazar.com/`. Search Console's "Page with redirect" entries (http://, www.) are expected and need no fix.
 
 ## Site structure
 - **Three pages: Home, Research, Media** (2026-11-11). The CV is a navbar link to the PDF, not a page. No Teaching page; grants, service and teaching live in the CV.

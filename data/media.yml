@@ -408,42 +408,47 @@
   outlet: Maryland Equity Project
   outlet_short: MEP
   authors: Bill, K., Blazar, D., Euzebio, D., & Liu, J.
-  date: '2024-05-20'
-  date_label: '2024'
+  date: '2024-09-01'
+  date_label: September 2024
   image: images/media/mep-2024-salaries.svg
+  link: https://marylandequityproject.org/files/briefs/MEP_Brief_Blueprint_TeacherSalaries_Sep2024.pdf
 - id: mep-2024-blueprint
   type: brief
   title: With large Blueprint investments in education, why are some Maryland districts struggling to fund their schools?
   outlet: Maryland Equity Project
   outlet_short: MEP
   authors: Bill, K., Blazar, D., & Scribner, C.
-  date: '2024-05-19'
-  date_label: '2024'
+  date: '2024-10-01'
+  date_label: October 2024
   image: images/media/mep-2024-blueprint.svg
+  link: https://marylandequityproject.org/files/briefs/MEP_Brief_Blueprint_Funding_Oct2024.pdf
 - id: mep-2024-community-schools
   type: brief
   title: 'Community school expansion in Maryland: Promise and precarity'
   outlet: Maryland Equity Project
   outlet_short: MEP
   authors: Bill, K., Rodriguez, S., Blazar, D., & Carson, N.
-  date: '2024-05-18'
-  date_label: '2024'
+  date: '2024-08-01'
+  date_label: August 2024
   image: images/media/mep-2024-community-schools.svg
+  link: https://marylandequityproject.org/files/briefs/MEP_Brief_Blueprint_CommunitySchools_Aug2024.pdf
 - id: mep-2024-prek
   type: brief
   title: Expanding pre-k in public schools will require expanding the pre-k teacher workforce. But how, and by how much?
   outlet: Maryland Equity Project
   outlet_short: MEP
   authors: Bill, K., Tirrell-Corbin, C., & Blazar, D.
-  date: '2024-05-17'
-  date_label: '2024'
+  date: '2024-04-02'
+  date_label: April 2024
   image: images/media/mep-2024-prek.svg
+  link: https://marylandequityproject.org/files/briefs/MEP_Brief_Blueprint_PreKWorkforce_Apr2024.pdf
 - id: mep-2024-cte
   type: brief
   title: Expanding CTE pathways requires prioritization and a program-specific approach
   outlet: Maryland Equity Project
   outlet_short: MEP
   authors: Bill, K., & Blazar, D.
-  date: '2024-05-16'
-  date_label: '2024'
+  date: '2024-04-01'
+  date_label: April 2024
   image: images/media/mep-2024-cte.svg
+  link: https://marylandequityproject.org/files/briefs/MEP_Brief_Blueprint_CTE_Apr2024.pdf

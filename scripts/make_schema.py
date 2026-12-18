@@ -77,7 +77,7 @@ def person():
                     {
                         "@type": "ResearchOrganization",
                         "name": "Maryland Equity Project",
-                        "url": "https://marylandequityproject.org",
+                        "url": "https://marylandequityproject.org/",
                     },
                 ],
                 "knowsAbout": [

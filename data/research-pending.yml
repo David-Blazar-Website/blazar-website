@@ -8,13 +8,6 @@
   authors: Blazar, D.
   topic: instruction
   image: images/research/wp-teaching-tradeoffs.svg
-- id: wp-307-trials
-  status: working
-  area: resources
-  title: 'Expanding educational opportunity for Black, Latinx, and low-income students: Evidence from 307 randomized trials on achievement, SEL, and attainment'
-  authors: Blazar, D., Song, D., Waller, A., Carson, N., Zhao, J., & Galindo, C.
-  topic: methods
-  image: images/research/wp-307-trials.svg
 - id: wp-service-scholarships
   status: working
   area: workforce
